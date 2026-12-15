@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather | Live conditions and 5-day forecast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="masthead">
+      <h1>Weather, <em>precisely.</em></h1>
+      <p class="intro">Live conditions and a five-day outlook for any city.</p>
+    </header>
+
+    <form id="form" class="search" novalidate>
+      <label for="city" class="visually-hidden">City name</label>
+      <input id="city" type="text" placeholder="Search a city, e.g. Pune" autocomplete="off">
+      <button id="searchBtn" type="submit">Get weather</button>
+    </form>
+
+    <!-- Loading, empty, error and success messages appear here -->
+    <p id="status" class="status" role="status" aria-live="polite">Search for a city to see its weather.</p>
+
+    <!-- Filled by JavaScript -->
+    <section id="current" class="current" hidden></section>
+
+    <section aria-label="5-day forecast">
+      <div id="forecast" class="forecast"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
